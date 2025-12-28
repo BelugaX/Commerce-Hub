@@ -1,0 +1,23 @@
+# dependencies
+node_modules
+
+# builds
+.next
+dist
+build
+
+# caches
+.cache
+.npm
+.nix
+
+# env
+.env
+.env.*
+
+# replit
+.replit
+replit.nix
+
+# logs
+*.log
